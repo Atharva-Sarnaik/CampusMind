@@ -1,0 +1,25 @@
+{
+  "name": "reducate-ai-assistant",
+  "version": "1.0.0",
+  "description": "CampusMind | Offline syllabus Q&A with PDF evidence",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.mjs",
+    "start": "node server.mjs",
+    "test": "node test.mjs",
+    "evaluate": "node evaluate.mjs",
+    "score": "node score.mjs"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "dompurify": "^3.5.2",
+    "lucide": "^1.96.0",
+    "marked": "^18.4.4",
+    "minisearch": "^7.3.0",
+    "node-llama-cpp": "^3.22.5",
+    "pdfjs-dist": "^5.4.624"
+  }
+}

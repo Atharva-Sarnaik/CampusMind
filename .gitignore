@@ -1,0 +1,27 @@
+node_modules/
+*.gguf
+*.pdf
+*.part
+pages.json
+placements.csv
+*.log
+private/
+Pitch and Intro Recordings/
+phrase.json
+submission/
+*.zip
+outputs/
+*.mp4
+*.webm
+*.mov
+*.wav
+*.docx
+*.xlsx
+.env*
+.vscode/
+.idea/
+.codex/
+.agents/
+.aws/
+*.pem
+*.key

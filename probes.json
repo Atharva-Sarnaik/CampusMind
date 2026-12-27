@@ -1,0 +1,166 @@
+[
+ {
+  "question": "Which code identifies Engineering Physics?",
+  "expected": "PH3151",
+  "page": 5,
+  "answer": "PH3151 · Engineering Physics",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 5,
+    "body": "SEMESTER I | Course title: Engineering Physics. Course code: PH3151. Category: BSC. Lectures 3, tutorials 0, practical periods 0, contact periods 3, credits 3."
+   }
+  ],
+  "seconds": 0.006,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "How many credits are allocated to MA3151?",
+  "expected": "4 credits",
+  "page": 5,
+  "answer": "MA3151 · Matrices and Calculus — 4 credits",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 5,
+    "body": "SEMESTER I | Course title: Matrices and Calculus. Course code: MA3151. Category: BSC. Lectures 3, tutorials 1, practical periods 0, contact periods 4, credits 4."
+   }
+  ],
+  "seconds": 0.001,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "What is the code for Ethical Hacking?",
+  "expected": "CCS344",
+  "page": 12,
+  "answer": "CCS344 · Ethical Hacking",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 12,
+    "body": "VERTICAL 4: CYBER SECURITY AND DATA PRIVACY | Course title: Ethical Hacking. Course code: CCS344. Category: PEC. Lectures 2, tutorials 0, practical periods 2, contact periods 4, credits 3."
+   }
+  ],
+  "seconds": 0.002,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "Which subject does MA3354 refer to?",
+  "expected": "Discrete Mathematics",
+  "page": 6,
+  "answer": "MA3354 · DISCRETE MATHEMATICS",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 62,
+    "body": "MA3354 DISCRETE MATHEMATICS L T P C 3 1 0 4 COURSE OBJECTIVES:  To extend student’s logical and mathematical maturity and ability to deal with abstraction.  To introduce most of the basic terminologies used in computer science courses and application of ideas to solve practical problems.  To understand the basic concepts of combinatorics and graph theory.  To familiarize the applications of algebraic structures.  To understand the concepts and significance of lattices and boolean algebra which are widely used in computer science and engineering. "
+   }
+  ],
+  "seconds": 0.001,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "How many credits does AD3311 carry?",
+  "expected": "1.5 credits",
+  "page": 6,
+  "answer": "AD3311 · Artificial Intelligence Laboratory — 1.5 credits",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 6,
+    "body": "SEMESTER III | Course title: Artificial Intelligence Laboratory. Course code: AD3311. Category: PCC. Lectures 0, tutorials 0, practical periods 3, contact periods 3, credits 1.5."
+   }
+  ],
+  "seconds": 0.001,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "What is the difference in credits between AD3512 and AD3811?",
+  "expected": "8 credits",
+  "page": 104,
+  "answer": "Difference: 8 credits (AD3512 = 2, AD3811 = 10).",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 7,
+    "body": " | Course title: Summer internship. Course code: AD3512. Category: EEC. Lectures 0, tutorials 0, practical periods 0, contact periods 0, credits 2."
+   },
+   {
+    "page": 8,
+    "body": "SEMESTER VIII /VII | Course title: Project Work / Internship. Course code: AD3811. Category: EEC. Lectures 0, tutorials 0, practical periods 20, contact periods 20, credits 10."
+   }
+  ],
+  "seconds": 0.003,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "How many credits are there in Semester I alone?",
+  "expected": "22",
+  "page": 5,
+  "answer": "Semester I total credits: 22",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 19,
+    "body": "Semester I total credits: 22"
+   }
+  ],
+  "seconds": 0.001,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "What is the email address of the AD3512 coordinator?",
+  "expected": "Not found",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 104,
+    "body": "AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 "
+   }
+  ],
+  "seconds": 0.311,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "How much is the 2027 admission deposit?",
+  "expected": "Not found",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 372,
+    "body": "363  Understand the insurance Industry in India UNIT I INTRODUCTION TO INDIAN BANKING SYSTEM 9 Overview of Banking system – Structure – Functions –Banking system in India - Key Regulations in Indian Banking sector –RBI. Relationship between Banker and Customer - Retail & Wholesale Banking – types of Accounts - Opening and operation of Accounts. UNIT II MANAGING BANK FUNDS/ PRODUCTS 9 Liquid Assets - Investment in securities - Advances - Loans.Negotiable Instruments – Cheques, Bills of Exchange & Promissory Notes.Designing deposit schemes– Asset and Liability Management – NPA’s – Current issues on NPA’s – M&A’s of banks into securities market UNIT III DEVELOPMENT IN BANKING TECHNOLOGY 9 Payment system in India – paper based – e payment –electronic banking –plastic money – e-money –forecasting of cash demand at ATM’s –The Information Technology Act, 2000 in India – RBI’s Financial Sector Technology vision document – security threats in e-banking & RBI’s Initiative. UNIT IV FINANCIAL SERVICES 9 Introduction – Need for Financial Services – Financial Services Market in India – NBFC –– Leasing and Hire Purchase –– mutual funds. Venture Capital Financing –Bill discounting –factoring – Merchant Banking UNIT V INSURANCE 9 Insurance –Concept - Need - History of"
+   }
+  ],
+  "seconds": 0.188,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ },
+ {
+  "question": "Can a student choose multiple verticals for a minor degree?",
+  "expected": "No, one vertical",
+  "page": 19,
+  "answer": "All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also.",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 19,
+    "body": "ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021."
+   }
+  ],
+  "seconds": 0.004,
+  "peakMiB": 2163,
+  "backend": "vulkan"
+ }
+]

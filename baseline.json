@@ -1,0 +1,702 @@
+[
+ {
+  "id": 1,
+  "question": "Which university issued this curriculum?",
+  "expected": "Anna University, Chennai",
+  "page": 1,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 340,
+    "body": "331 Edition 2019 REFERENCES: 1. Ecological Census Technique: A Handbook, Cambridge University Press, Sutherland, W. 2. Encyclopedia of Biodiversity, Academic Press, Simonson Asher Levin. COURSE OUTCOMES Upon successful completion of this course, students will: CO1: An insight into the structure and function of diversity for ecosystem stability. CO2: Understand the concept of animal diversity and taxonomy CO3: Understand socio-economic issues pertaining to biodiversity CO4: An understanding of biodiversity in community resource management. CO5: Student can apply fundamental knowledge of biodiversity conservation to solve problems associated with infrastructure development. CO’s-PO’s & PSO’s MAPPING CO’s PO’s PSO’s 1 2 3 4 5 6 7 8 9 10 11 12 1 2 3 1 2 2 2 2 2 2 2 2 2 2 3 2 3 2 2 3 2 3 4 3 2 2 2 2 2 2 3 2 3 5 2 3 2 1 1 2 Avg. 3 2 3 2 2 2 1 2 2 2 2 1 3 2 3 1.low, 2-medium, 3-high, ‘-“- no correlation Note: The average value of this course to be used for program articulation matrix. OEE353 INTRODUCTION TO CONTROL SYSTEMS L T P C 3 0 0 3 COURSE OBJECTIVES  To"
+   },
+   {
+    "page": 208,
+    "body": "199 It is expected that this course will make students aware of the theoretical aspect of the state, its organs, its operationalization aspect, the background and philosophy behind the founding of the present political system, broad streams and challenges of national integration and nation-building in India. It will equip the students with the real understanding of our political system/ process in correct perspective and make them sit up and think for devising ways for better participation in the system with a view to making the governance and delivery system better for the common man who is often left unheard and unattended in our democratic setup besides generating a lot of dissatisfaction and difficulties for the system. SUGGESTED READING: i. Sunil Khilnani, The Idea of India. Penguin India Ltd., New Delhi. ii. Madhav Khosla, The Indian Constitution, Oxford University Press. New Delhi, 2012. iii. Brij Kishore Sharma, Introduction to the Indian Constitution, PHI, New Delhi, latest edition. iv. Sumantra Bose, Transforming India: Challenges to the World’s Largest Democracy, Picador India, 2013. v. Atul Kohli, Democracy and Discontent: India’s Growing Crisis of Governability, Cambridge University Press, Cambridge, U. K., 1991. vi. M. P. Singh and Rekha Saxena, Indian Politics: Contemporary Issues and"
+   },
+   {
+    "page": 50,
+    "body": "41 Practicing three dimensional modeling of isometric projection of simple objects by CAD Software (Not for examination) TOTAL: (L=30+P=60) 90 PERIODS COURSE OUTCOMES: On successful completion of this course, the student will be able to CO1:Use BIS conventions and specifications for engineering drawing. CO2:Construct the conic curves, involutes and cycloid. CO3:Solve practical problems involving projection of lines. CO4:Draw the orthographic, isometric and perspective projections of simple solids. CO5:Draw the development of simple solids. TEXT BOOK: 1. Bhatt N.D. and Panchal V.M., “Engineering Drawing”, Charotar Publishing House, 53rd Edition, 2019. 2. Natarajan K.V., “A Text Book of Engineering Graphics”, Dhanalakshmi Publishers, Chennai, 2018. 3. Parthasarathy, N. S. and Vela Murali, “Engineering Drawing”, Oxford University Press, 2015 REFERENCES: 1. Basant Agarwal and Agarwal C.M., “Engineering Drawing”, McGraw Hill, 2nd Edition, 2019. 2. Gopalakrishna K.R., “Engineering Drawing” (Vol. I&II combined), Subhas Publications, Bangalore, 27th Edition, 2017. 3. Luzzader, Warren.J. and Duff,John M., “Fundamentals of Engineering Drawing with an introduction to Interactive Computer Graphics for Design and Production, Eastern Economy Edition, Prentice Hall of India Pvt. Ltd, New Delhi, 2005. 4. Parthasarathy N. S. and Vela Murali, “Engineering Graphics”, Oxford University, Press, New Delhi, 2015. 5. Shah M.B., and Rana B.C., “Engineering Drawing”, Pearson"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.369,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 2,
+  "question": "Which regulations year applies to the non-autonomous affiliated colleges?",
+  "expected": "2021",
+  "page": 1,
+  "answer": "The regulations year that applies to the non-autonomous affiliated colleges is 2021.",
+  "sources": [
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I. PROGRAM EDUCATIONAL OBJECTIVES (PEOs) Graduates can 1. Utilize their proficiencies in the fundamental knowledge of basic sciences, mathematics, Artificial Intelligence, data science and statistics to build systems that require management and analysis of large volumes of data. 2. Advance their technical skills to pursue pioneering research in the field of AI and Data Science and create disruptive and sustainable solutions for the welfare of ecosystems. 3. Think logically, pursue lifelong learning and collaborate with an ethical attitude in a multidisciplinary team. 4. Design and model AI based solutions to critical problem domains in the real world. 5. Exhibit innovative thoughts and creative ideas for effective contribution towards economy building. II.PROGRAM OUTCOMES (POs) PO# Graduate Attribute 1 Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems. 2 Problem analysis: Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences. 3 Design/development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with"
+   },
+   {
+    "page": 186,
+    "body": "177 UNIT II ETHICAL INITIATIVES IN AI 6 International ethical initiatives-Ethical harms and concerns-Case study: healthcare robots, Autonomous Vehicles , Warfare and weaponization. UNIT III AI STANDARDS AND REGULATION 6 Model Process for Addressing Ethical Concerns During System Design - Transparency of Autonomous Systems-Data Privacy Process- Algorithmic Bias Considerations - Ontological Standard for Ethically Driven Robotics and Automation Systems UNIT IV ROBOETHICS: SOCIAL AND ETHICAL IMPLICATION OF ROBOTICS 6 Robot-Roboethics- Ethics and Morality- Moral Theories-Ethics in Science and Technology - Ethical Issues in an ICT Society- Harmonization of Principles- Ethics and Professional Responsibility- Roboethics Taxonomy. UNIT V AI AND ETHICS- CHALLENGES AND OPPORTUNITIES 6 Challenges - Opportunities- ethical issues in artificial intelligence- Societal Issues Concerning the Application of Artificial Intelligence in Medicine- decision-making role in industries-National and International Strategies on AI. 30 PERIODS COURSE OUTCOMES: On completion of the course, the students will be able to CO1:Learn about morality and ethics in AI CO2:Acquire the knowledge of real time application ethics, issues and its challenges. CO3:Understand the ethical harms and ethical initiatives in AI CO4:Learn about AI standards and Regulations like AI Agent, Safe Design of Autonomous and Semi-Autonomous Systems CO5:Understand the concepts of Roboethics and Morality with professional responsibilities."
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.428,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 3,
+  "question": "How many total credits are required for the B.Tech programme?",
+  "expected": "163",
+  "page": 8,
+  "answer": "22",
+  "sources": [
+   {
+    "page": 19,
+    "body": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover,"
+   },
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 269,
+    "body": "benefits of licensing, licensing of basic types of IPR, licensing clauses of IPR. Case studies of patent infringement, compulsory licensing, simple patent license agreements. UNIT V INTERNATIONAL BACKGROUND OF INTELLECTUAL PROPERTY 9 International Background of Intellectual Property- Paris Convention, Berne convention, World Trade Organization (WTO), World Intellectual Property Organization (WIPO), Trade Related Aspects of Intellectual Property Rights (TRIPS) and Patent Co-operation Treaty (PCT). TOTAL:45 PERIODS TEXT BOOKS: 1. N. Nagpal, M. Arora, M.R.D. Usman, S. Rahar, “Intellectual Property Rights” Edu creation Publishing, New Delhi, 2017. 2. The Patents Act, 1970 (Bare Act with Short Notes) (New Delhi: Universal Law Publishing Company Pvt. Ltd. 2012. 3. B.S. Rao, P.V. Appaji, “Intellectual Property Rights in Pharmaceutical Industry: Theory and Practice”, 2015. REFERENCES: 1. Patents for Chemicals, Pharmaceuticals, & Biotechnology-Fundamentals of Global Law, Practice and Strategy. Philip W. Grubb, Oxford University Press, 2004. 2. Basic Principles of patent law – Basics principles and acquisition of IPR. Ramakrishna T. CIPRA, NLSIU, Bangalore, 2005 3. S. Lakshmana Prabu, TNK. Suriyaprakash, “Intellectual Property Rights”, 1st ed., In Tech open access, Croatia, 2017. COURSE OUTCOME The student will be able to C1 Understand and differentiate the categories of intellectual property rights."
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.306,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 4,
+  "question": "What is the course code for Matrices and Calculus?",
+  "expected": "MA3151",
+  "page": 5,
+  "answer": "The course code for Matrices and Calculus is HS3152.",
+  "sources": [
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 27,
+    "body": "18 MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. UNIT I MATRICES 9 + 3 Eigenvalues and Eigenvectors of a real matrix – Characteristic equation – Properties of Eigenvalues and Eigenvectors – Cayley - Hamilton theorem – Diagonalization of matrices by orthogonal transformation – Reduction of a quadratic form to canonical form by orthogonal transformation – Nature of quadratic forms – Applications : Stretching of an elastic membrane. UNIT II DIFFERENTIAL CALCULUS 9 + 3 Representation of functions - Limit of a function - Continuity - Derivatives - Differentiation rules (sum, product, quotient, chain rules) - Implicit differentiation - Logarithmic differentiation - Applications : Maxima and Minima of functions of one variable. UNIT III FUNCTIONS OF SEVERAL VARIABLES 9 + 3 Partial differentiation – Homogeneous"
+   },
+   {
+    "page": 3,
+    "body": "3 Mapping of Course Outcome and Programme Outcome Year Sem Course name PO PSO 1 2 3 4 5 6 7 8 9 10 11 12 1 2 3 I I Induction Programme Professional English - I 1.6 2.2 1.8 2.2 1.5 3 3 3 1.6 3 3 3 - - - Matrices and Calculus 3 3 1 1 0 0 0 0 2 0 2 3 - - - Engineering Physics 3 3 1.6 1.2 1.8 1 - - - - - 1 - - - Engineering Chemistry 2.8 1.3 1.6 1 - 1.5 1.8 - - - 1.5 - - - Problem Solving and Python Programming 2 3 3 3 2 - - - - - 2 2 3 3 தமிழர் மரபு /Heritage of Tamils Problem Solving and Python Programming Laboratory 2 3 3 3 2 - - - - - 2 2 3 3 - Physics and Chemistry Laboratory 3 2.4 2.6 1 1 2.6 1.3 1.6 1 1 1.4 1.8 - - - - 1.3 - - - English Laboratory $ 3 3 3 3 1 3 3 3 3 3 3 3 - - - II Professional English - II 3 3 3 3 2.75"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.393,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 5,
+  "question": "What is the course title of AD3301?",
+  "expected": "Data Exploration and Visualization",
+  "page": 6,
+  "answer": "The course title of AD3301 is Data Exploration and Visualization.",
+  "sources": [
+   {
+    "page": 6,
+    "body": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0"
+   },
+   {
+    "page": 69,
+    "body": "60 2 2 1 1 3 2 - - - 2 2 1 2 2 2 2 3 3 2 1 2 2 - - - 2 1 1 2 1 3 3 4 3 2 3 2 2 - - - 3 3 3 2 2 1 2 5 3 1 2 3 3 - - - 2 2 2 2 3 1 3 AVG 3 2 2 2 2 - - - 2 2 2 2 2 2 2 1 - low, 2 - medium, 3 - high, ‘-' - no correlation AD3301 DATA EXPLORATION AND VISUALIZATION L T P C 3 0 2 4 OBJECTIVES:  To outline an overview of exploratory data analysis.  To implement data visualization using Matplotlib.  To perform univariate data exploration and analysis.  To apply bivariate data exploration and analysis.  To use Data exploration and visualization techniques for multivariate and time series data. UNIT I EXPLORATORY DATA ANALYSIS 9 EDA fundamentals – Understanding data science – Significance of EDA – Making sense of data – Comparing EDA with classical and Bayesian analysis – Software tools for EDA - Visual Aids for EDA- Data transformation techniques-merging database, reshaping and pivoting,"
+   },
+   {
+    "page": 22,
+    "body": "13 VERTICAL 3: PUBLIC ADMINISTRATION S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CMG343 Principles of Public Administration PEC 3 0 0 3 3 2. CMG344 Constitution of India PEC 3 0 0 3 3 3. CMG345 Public Personnel Administration PEC 3 0 0 3 3 4. CMG346 Administrative Theories PEC 3 0 0 3 3 5. CMG347 Indian Administrative System PEC 3 0 0 3 3 6. CMG348 Public Policy Administration PEC 3 0 0 3 3 VERTICAL 4: BUSINESS DATA ANALYTICS S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CMG349 Statistics for Management PEC 3 0 0 3 3 2. CMG350 Datamining For Business Intelligence PEC 3 0 0 3 3 3. CMG351 Human Resource Analytics PEC 3 0 0 3 3 4. CMG352 Marketing And Social Media Web Analytics PEC 3 0 0 3 3 5. CMG353 Operation And Supply Chain Analytics PEC 3 0 0 3 3 6. CMG354 Financial Analytics PEC 3 0 0 3 3 VERTICAL 5: ENVIRONMENT AND SUSTAINABILITY S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.387,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 6,
+  "question": "How many weeks does the AD3512 summer internship last?",
+  "expected": "4 weeks",
+  "page": 104,
+  "answer": "The AD3512 summer internship lasts for 04 weeks.",
+  "sources": [
+   {
+    "page": 104,
+    "body": "95 AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 COURSE OUTCOMES: On completion of the course, the student will know about CO1: Industry Practices, Processes,Techniques, technology, automation and other core aspects of software industry CO2: Analyze, Design solutions to complex business problems CO3: Build and deploy solutions for target platform CO4: Preparation of Technical reports and presentation AD3811"
+   },
+   {
+    "page": 7,
+    "body": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC -"
+   },
+   {
+    "page": 4,
+    "body": "2.6 2 2.2 2.8 2.6 Deep Learning Laboratory 2.6 2.6 1.6 2 1.4 - - - 2 2.4 2.2 1.6 2.4 2.8 2 Summer internship VI Embedded Systems and IoT 2.6 2 3 2.4 1.5 - - - 1 2.2 2.2 2.4 2.2 1.6 2.6 IV VII Human Values and Ethics Summer internship VIII Project Work / Internship 1 - low, 2 - medium, 3 - high, ‘-' - no correlation"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.379,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 7,
+  "question": "What is the code for the Artificial Intelligence Laboratory?",
+  "expected": "AD3311",
+  "page": 6,
+  "answer": "The code for the Artificial Intelligence Laboratory is AD3311.",
+  "sources": [
+   {
+    "page": 6,
+    "body": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0"
+   },
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 4,
+    "body": "4 Data Exploration and Visualization 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Database Design and Management Laboratory 2 2 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence Laboratory 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Professional Development$ IV Probability and Statistics 3 3 1 1 0 0 0 0 2 0 0 2 Operating Systems 2 2 2 2 1 - - - 2 2 2 2 2 1 2 Machine Learning 2 2 3 2 2 - - - 2 2 2 2 2 2 1 Fundamentals of Data Science and Analytics 1 1 2 2 2 - - - 3 2 2 2 3 2 1 Computer Networks 2 2 2 2 2 - - - 2 2 2 1 2 2 2 Environmental Sciences and Sustainability 2.8 1.8 1 1 - 2.2 2.4 - - - - 1.8 - - - Data Science and Analytics Laboratory 2 2 1 2 2 - - - 2 2 2"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.423,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 8,
+  "question": "Which topic is Unit I of MA3151 Matrices and Calculus?",
+  "expected": "Matrices",
+  "page": 27,
+  "answer": "Unit I of MA3151 Matrices and Calculus covers the following topics:\n- Matrices\n- Eigenvalues and Eigenvectors of a real matrix\n- Characteristic equation\n- Properties of Eigenvalues and Eigenvectors\n- Cayley-Hamilton theorem\n- Diagonalization of matrices by orthogonal transformation\n- Reduction of a quadratic form to canonical form by orthogonal transformation\n- Nature of quadratic forms\n- Applications: Stretching of an elastic membrane.",
+  "sources": [
+   {
+    "page": 27,
+    "body": "18 MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. UNIT I MATRICES 9 + 3 Eigenvalues and Eigenvectors of a real matrix – Characteristic equation – Properties of Eigenvalues and Eigenvectors – Cayley - Hamilton theorem – Diagonalization of matrices by orthogonal transformation – Reduction of a quadratic form to canonical form by orthogonal transformation – Nature of quadratic forms – Applications : Stretching of an elastic membrane. UNIT II DIFFERENTIAL CALCULUS 9 + 3 Representation of functions - Limit of a function - Continuity - Derivatives - Differentiation rules (sum, product, quotient, chain rules) - Implicit differentiation - Logarithmic differentiation - Applications : Maxima and Minima of functions of one variable. UNIT III FUNCTIONS OF SEVERAL VARIABLES 9 + 3 Partial differentiation – Homogeneous"
+   },
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 3,
+    "body": "3 Mapping of Course Outcome and Programme Outcome Year Sem Course name PO PSO 1 2 3 4 5 6 7 8 9 10 11 12 1 2 3 I I Induction Programme Professional English - I 1.6 2.2 1.8 2.2 1.5 3 3 3 1.6 3 3 3 - - - Matrices and Calculus 3 3 1 1 0 0 0 0 2 0 2 3 - - - Engineering Physics 3 3 1.6 1.2 1.8 1 - - - - - 1 - - - Engineering Chemistry 2.8 1.3 1.6 1 - 1.5 1.8 - - - 1.5 - - - Problem Solving and Python Programming 2 3 3 3 2 - - - - - 2 2 3 3 தமிழர் மரபு /Heritage of Tamils Problem Solving and Python Programming Laboratory 2 3 3 3 2 - - - - - 2 2 3 3 - Physics and Chemistry Laboratory 3 2.4 2.6 1 1 2.6 1.3 1.6 1 1 1.4 1.8 - - - - 1.3 - - - English Laboratory $ 3 3 3 3 1 3 3 3 3 3 3 3 - - - II Professional English - II 3 3 3 3 2.75"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 1.054,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 9,
+  "question": "What is the code for Cloud Services Management in Vertical 3?",
+  "expected": "CCS336",
+  "page": 12,
+  "answer": "The code for Cloud Services Management in Vertical 3 is CCS336.",
+  "sources": [
+   {
+    "page": 12,
+    "body": "3 VERTICAL 3: CLOUD COMPUTING AND DATA CENTER TECHNOLOGIES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS372 Virtualization PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS341 Data Warehousing PEC 2 0 2 4 3 5. CCS367 Storage Technologies PEC 3 0 0 3 3 6. CCS365 Software Defined Networks PEC 2 0 2 4 3 7. CCS368 Stream Processing PEC 2 0 2 4 3 8. CCS362 Security and Privacy in Cloud PEC 2 0 2 4 3 VERTICAL 4: CYBER SECURITY AND DATA PRIVACY S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS344 Ethical Hacking PEC 2 0 2 4 3 2. CCS343 Digital and Mobile Forensics PEC 2 0 2 4 3 3. CCS363 Social Network Security PEC 2 0 2 4 3 4. CCS351 Modern Cryptography PEC 2 0 2 4 3 5. CB3591 Engineering Secure Software Systems PEC 2 0 2 4 3 6. CCS339 Cryptocurrency and Blockchain Technologies PEC 2 0"
+   },
+   {
+    "page": 11,
+    "body": "2 PROFESSIONAL ELECTIVE COURSES: VERTICALS VERTICAL 1: VERTICALS FOR AIDS I S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS350 Knowledge Engineering PEC 2 0 2 4 3 2. CCS360 Recommender Systems PEC 2 0 2 4 3 3. CCS364 Soft Computing PEC 2 0 2 4 3 4. CCS369 Text and Speech Analysis PEC 2 0 2 4 3 5. CCW331 Business Analytics PEC 2 0 2 4 3 6. CCS349 Image and Video Analytics PEC 2 0 2 4 3 7. CCS338 Computer Vision PEC 2 0 2 4 3 VERTICAL 2: FULL STACK DEVELOPMENT FOR IT S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS332 App Development PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS370 UI and UX Design PEC 2 0 2 4 3 5. CCS366 Software Testing and Automation PEC 2 0 2 4 3 6. CCS374 Web Application Security PEC 2 0 2 4 3 7. CCS342 DevOps PEC 2 0"
+   },
+   {
+    "page": 10,
+    "body": "1 PROFESSIONAL ELECTIVE COURSES: VERTICALS Registration of Professional Elective Courses from Verticals: Refer to the Regulations 2021, Clause 6.3. (Amended on 27.07.2023) Vertical for AIDS I Vertical II Full Stack Development for IT Vertical III Cloud Computing and Data Center Technologies Vertical IV Cyber Security and Data Privacy Vertical V Creative Media Vertical VI Emerging Technologies Vertical for AIDS II Knowledge Engineering Cloud Computing Cloud Computing Ethical Hacking Augmented Reality/Virtual Reality Augmented Reality/Virtual Reality Bio-Inspired Optimization Techniques Recommender Systems App Development Virtualization Digital and Mobile Forensics Multimedia and Animation Robotic Process Automation App Development Soft Computing Cloud Services Management Cloud Services Management Social Network Security Video Creation and Editing Neural Networks and Deep Learning Health Care Analytics Text and Speech Analysis UI and UX Design Data Warehousing Modern Cryptography UI and UX Design Cyber Security Cyber Security Business Analytics Software Testing and Automation Storage Technologies Engineering Secure Software Systems Digital marketing Quantum Computing Optimization Techniques Image and video analytics Web Application Security Software Defined Networks Cryptocurrency and Blockchain Technologies Multimedia Data Compression and Storage Cryptocurrency and Blockchain Technologies Game Theory Computer Vision DevOps Stream Processing Network Security Game Development Game Development Cognitive Science Principles of Programming Languages Security and Privacy"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.404,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 10,
+  "question": "What is the title of professional elective Vertical 4 containing Ethical Hacking?",
+  "expected": "Cyber Security and Data Privacy",
+  "page": 12,
+  "answer": "The title of the professional elective course in Vertical 4 containing Ethical Hacking is \"Cyber Security and Data Privacy\".",
+  "sources": [
+   {
+    "page": 10,
+    "body": "1 PROFESSIONAL ELECTIVE COURSES: VERTICALS Registration of Professional Elective Courses from Verticals: Refer to the Regulations 2021, Clause 6.3. (Amended on 27.07.2023) Vertical for AIDS I Vertical II Full Stack Development for IT Vertical III Cloud Computing and Data Center Technologies Vertical IV Cyber Security and Data Privacy Vertical V Creative Media Vertical VI Emerging Technologies Vertical for AIDS II Knowledge Engineering Cloud Computing Cloud Computing Ethical Hacking Augmented Reality/Virtual Reality Augmented Reality/Virtual Reality Bio-Inspired Optimization Techniques Recommender Systems App Development Virtualization Digital and Mobile Forensics Multimedia and Animation Robotic Process Automation App Development Soft Computing Cloud Services Management Cloud Services Management Social Network Security Video Creation and Editing Neural Networks and Deep Learning Health Care Analytics Text and Speech Analysis UI and UX Design Data Warehousing Modern Cryptography UI and UX Design Cyber Security Cyber Security Business Analytics Software Testing and Automation Storage Technologies Engineering Secure Software Systems Digital marketing Quantum Computing Optimization Techniques Image and video analytics Web Application Security Software Defined Networks Cryptocurrency and Blockchain Technologies Multimedia Data Compression and Storage Cryptocurrency and Blockchain Technologies Game Theory Computer Vision DevOps Stream Processing Network Security Game Development Game Development Cognitive Science Principles of Programming Languages Security and Privacy"
+   },
+   {
+    "page": 11,
+    "body": "2 PROFESSIONAL ELECTIVE COURSES: VERTICALS VERTICAL 1: VERTICALS FOR AIDS I S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS350 Knowledge Engineering PEC 2 0 2 4 3 2. CCS360 Recommender Systems PEC 2 0 2 4 3 3. CCS364 Soft Computing PEC 2 0 2 4 3 4. CCS369 Text and Speech Analysis PEC 2 0 2 4 3 5. CCW331 Business Analytics PEC 2 0 2 4 3 6. CCS349 Image and Video Analytics PEC 2 0 2 4 3 7. CCS338 Computer Vision PEC 2 0 2 4 3 VERTICAL 2: FULL STACK DEVELOPMENT FOR IT S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS332 App Development PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS370 UI and UX Design PEC 2 0 2 4 3 5. CCS366 Software Testing and Automation PEC 2 0 2 4 3 6. CCS374 Web Application Security PEC 2 0 2 4 3 7. CCS342 DevOps PEC 2 0"
+   },
+   {
+    "page": 12,
+    "body": "3 VERTICAL 3: CLOUD COMPUTING AND DATA CENTER TECHNOLOGIES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS372 Virtualization PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS341 Data Warehousing PEC 2 0 2 4 3 5. CCS367 Storage Technologies PEC 3 0 0 3 3 6. CCS365 Software Defined Networks PEC 2 0 2 4 3 7. CCS368 Stream Processing PEC 2 0 2 4 3 8. CCS362 Security and Privacy in Cloud PEC 2 0 2 4 3 VERTICAL 4: CYBER SECURITY AND DATA PRIVACY S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS344 Ethical Hacking PEC 2 0 2 4 3 2. CCS343 Digital and Mobile Forensics PEC 2 0 2 4 3 3. CCS363 Social Network Security PEC 2 0 2 4 3 4. CCS351 Modern Cryptography PEC 2 0 2 4 3 5. CB3591 Engineering Secure Software Systems PEC 2 0 2 4 3 6. CCS339 Cryptocurrency and Blockchain Technologies PEC 2 0"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.526,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 11,
+  "question": "For AD3512, what must be submitted after training and when is it due?",
+  "expected": "Detailed report within ten days of the start of the next semester",
+  "page": 104,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 104,
+    "body": "95 AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 COURSE OUTCOMES: On completion of the course, the student will know about CO1: Industry Practices, Processes,Techniques, technology, automation and other core aspects of software industry CO2: Analyze, Design solutions to complex business problems CO3: Build and deploy solutions for target platform CO4: Preparation of Technical reports and presentation AD3811"
+   },
+   {
+    "page": 104,
+    "body": "problems approved by the Department / organization that offered the internship / project. The student can select any topic which is relevant to his/her specialization of the programme. The student should continue the work on the selected topic as per the formulated methodology. At the end of the semester, after completing the work to the satisfaction of the supervisor and review committee, a detailed report which contains clear definition of the identified problem, detailed literature review related to the area of work and methodology for carrying out the work, results and discussion, conclusion and references should be prepared as per the format prescribed by the University and submitted to the Head of the department. The students will be evaluated based on the report and viva-voce examination by a panel of examiners as per the Regulations. TOTAL: 300 PERIODS"
+   },
+   {
+    "page": 23,
+    "body": "14 IP3151 INDUCTION PROGRAMME This is a mandatory 2 week programme to be conducted as soon as the students enter the institution. Normal classes start only after the induction program is over. The induction programme has been introduced by AICTE with the following objective: “Engineering colleges were established to train graduates well in the branch/department of admission, have a holistic outlook, and have a desire to work for national needs and beyond. The graduating student must have knowledge and skills in the area of his/her study. However, he/she must also have a broad understanding of society and relationships. Character needs to be nurtured as an essential quality by which he/she would understand and fulfill his/her responsibility as an engineer, a citizen and a human being. Besides the above, several meta-skills and underlying values are needed.” “One will have to work closely with the newly joined students in making them feel comfortable, allow them to explore their academic interests and activities, reduce competition and make them work for excellence, promote bonding within them, build relations between teachers and students, give a broader view of life, and build character. “ Hence, the purpose of this programme is to make the students feel"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.302,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 12,
+  "question": "How do Honours and Minor differ in the verticals students may choose?",
+  "expected": "Honours allows one or more verticals of the same programme. Minor uses one vertical of another programme or an approved minor vertical.",
+  "page": 19,
+  "answer": "Honours and Minor differ in that Honours students can register for additional courses from semester V onwards, which must be from the same vertical or a combination of different verticals of the same programme of study only. Minor degree students can register for additional courses from semester V onwards, and these courses must be in a particular vertical from any one of the other programmes, and they can also register for courses from any one of the following verticals also.",
+  "sources": [
+   {
+    "page": 19,
+    "body": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover,"
+   },
+   {
+    "page": 14,
+    "body": "5 VERTICAL 7: VERTICALS FOR AIDS II S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. AD3001 Bio-Inspired Optimization Techniques PEC 3 0 0 3 3 2. CCS332 App Development PEC 2 0 2 4 3 3. AD3002 Health Care Analytics PEC 3 0 0 3 3 4. CCS340 Cyber Security PEC 2 0 2 4 3 5. CCS357 Optimization Techniques PEC 2 0 2 4 3 6. CCS348 Game Theory PEC 2 0 2 4 3 7. CCS337 Cognitive Science PEC 2 0 2 4 3 8. CCS345 Ethics and AI PEC 2 0 2 4 3 OPEN ELECTIVES (Students shall choose the open elective courses, such that the course contents are not similar to any other course contents/title under other course categories). OPEN ELECTIVES – I S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. OAS351 Space Science OEC 3 0 0 3 3 2. OIE351 Introduction to Industrial Engineering OEC 3 0 0 3 3 3. OBT351 Food, Nutrition and Health OEC 3 0 0 3 3 4. OCE351 Environmental and Social Impact Assessment OEC 3 0"
+   },
+   {
+    "page": 19,
+    "body": "courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021."
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.91,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 13,
+  "question": "When can students start additional courses for Honours and how many extra credits are needed?",
+  "expected": "Semester V onwards, 18 extra credits",
+  "page": 19,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 19,
+    "body": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover,"
+   },
+   {
+    "page": 27,
+    "body": "18 MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. UNIT I MATRICES 9 + 3 Eigenvalues and Eigenvectors of a real matrix – Characteristic equation – Properties of Eigenvalues and Eigenvectors – Cayley - Hamilton theorem – Diagonalization of matrices by orthogonal transformation – Reduction of a quadratic form to canonical form by orthogonal transformation – Nature of quadratic forms – Applications : Stretching of an elastic membrane. UNIT II DIFFERENTIAL CALCULUS 9 + 3 Representation of functions - Limit of a function - Continuity - Derivatives - Differentiation rules (sum, product, quotient, chain rules) - Implicit differentiation - Logarithmic differentiation - Applications : Maxima and Minima of functions of one variable. UNIT III FUNCTIONS OF SEVERAL VARIABLES 9 + 3 Partial differentiation – Homogeneous"
+   },
+   {
+    "page": 23,
+    "body": "14 IP3151 INDUCTION PROGRAMME This is a mandatory 2 week programme to be conducted as soon as the students enter the institution. Normal classes start only after the induction program is over. The induction programme has been introduced by AICTE with the following objective: “Engineering colleges were established to train graduates well in the branch/department of admission, have a holistic outlook, and have a desire to work for national needs and beyond. The graduating student must have knowledge and skills in the area of his/her study. However, he/she must also have a broad understanding of society and relationships. Character needs to be nurtured as an essential quality by which he/she would understand and fulfill his/her responsibility as an engineer, a citizen and a human being. Besides the above, several meta-skills and underlying values are needed.” “One will have to work closely with the newly joined students in making them feel comfortable, allow them to explore their academic interests and activities, reduce competition and make them work for excellence, promote bonding within them, build relations between teachers and students, give a broader view of life, and build character. “ Hence, the purpose of this programme is to make the students feel"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.273,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 14,
+  "question": "If I undergo internship in Semester VII, when will the Semester VII courses be offered?",
+  "expected": "Semester VIII",
+  "page": 8,
+  "answer": "If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII.",
+  "sources": [
+   {
+    "page": 8,
+    "body": "8 S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. GE3791 Human Values and Ethics HSMC 2 0 0 2 2 2. Elective - Management# HSMC 3 0 0 3 3 3. Open Elective – II** OEC 3 0 0 3 3 4. Open Elective – III** OEC 3 0 0 3 3 5. Open Elective – IV** OEC 3 0 0 3 3 TOTAL 14 0 0 14 14 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. ** Open Elective II - IV (Shall be chosen from the list of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT"
+   },
+   {
+    "page": 8,
+    "body": "PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT COURSES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. GE3751 Principles of Management HSMC 3 0 0 3 3 2. GE3752 Total Quality Management HSMC 3 0 0 3 3 3. GE3753 Engineering Economics and Financial Accounting HSMC 3 0 0 3 3 4. GE3754 Human Resource Management HSMC 3 0 0 3 3 5. GE3755 Knowledge Management HSMC 3 0 0 3 3 6. GE3792 Industrial Management HSMC 3 0 0 3 3"
+   },
+   {
+    "page": 7,
+    "body": "CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC - - - - 3 5. Professional Elective V PEC - - - - 3 6. Professional Elective VI PEC - - - - 3 7. Mandatory Course-II & AC 3 0 0 3 Non-credit course 8. NCC Credit Course Level 3# 3 0 0 3 TOTAL - - - - 19 *Open Elective – I Shall be chosen from the list of open electives offered by other Programmes & Mandatory Course-II is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-II) # NCC Credit Course level 3 is offered for NCC students only. The grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA SEMESTER VII / VIII*"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 1.164,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 15,
+  "question": "Compare the credits of AD3512 Summer Internship and AD3811 Project Work / Internship.",
+  "expected": "AD3512 has 2, AD3811 has 10",
+  "page": 104,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 8,
+    "body": "8 S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. GE3791 Human Values and Ethics HSMC 2 0 0 2 2 2. Elective - Management# HSMC 3 0 0 3 3 3. Open Elective – II** OEC 3 0 0 3 3 4. Open Elective – III** OEC 3 0 0 3 3 5. Open Elective – IV** OEC 3 0 0 3 3 TOTAL 14 0 0 14 14 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. ** Open Elective II - IV (Shall be chosen from the list of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT"
+   },
+   {
+    "page": 8,
+    "body": "PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT COURSES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. GE3751 Principles of Management HSMC 3 0 0 3 3 2. GE3752 Total Quality Management HSMC 3 0 0 3 3 3. GE3753 Engineering Economics and Financial Accounting HSMC 3 0 0 3 3 4. GE3754 Human Resource Management HSMC 3 0 0 3 3 5. GE3755 Knowledge Management HSMC 3 0 0 3 3 6. GE3792 Industrial Management HSMC 3 0 0 3 3"
+   },
+   {
+    "page": 4,
+    "body": "2.6 2 2.2 2.8 2.6 Deep Learning Laboratory 2.6 2.6 1.6 2 1.4 - - - 2 2.4 2.2 1.6 2.4 2.8 2 Summer internship VI Embedded Systems and IoT 2.6 2 3 2.4 1.5 - - - 1 2.2 2.2 2.4 2.2 1.6 2.6 IV VII Human Values and Ethics Summer internship VIII Project Work / Internship 1 - low, 2 - medium, 3 - high, ‘-' - no correlation"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.25,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 16,
+  "question": "Which two laboratory courses in Semester IV each have four practical periods per week?",
+  "expected": "AD3411 Data Science and Analytics Laboratory and AD3461 Machine Learning Laboratory",
+  "page": 6,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 6,
+    "body": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0"
+   },
+   {
+    "page": 7,
+    "body": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC -"
+   },
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.33,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 17,
+  "question": "In Vertical 3 Cloud Computing and Data Center Technologies, which course has zero practical periods and what is its code?",
+  "expected": "Storage Technologies, CCS367",
+  "page": 12,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 12,
+    "body": "3 VERTICAL 3: CLOUD COMPUTING AND DATA CENTER TECHNOLOGIES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS372 Virtualization PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS341 Data Warehousing PEC 2 0 2 4 3 5. CCS367 Storage Technologies PEC 3 0 0 3 3 6. CCS365 Software Defined Networks PEC 2 0 2 4 3 7. CCS368 Stream Processing PEC 2 0 2 4 3 8. CCS362 Security and Privacy in Cloud PEC 2 0 2 4 3 VERTICAL 4: CYBER SECURITY AND DATA PRIVACY S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS344 Ethical Hacking PEC 2 0 2 4 3 2. CCS343 Digital and Mobile Forensics PEC 2 0 2 4 3 3. CCS363 Social Network Security PEC 2 0 2 4 3 4. CCS351 Modern Cryptography PEC 2 0 2 4 3 5. CB3591 Engineering Secure Software Systems PEC 2 0 2 4 3 6. CCS339 Cryptocurrency and Blockchain Technologies PEC 2 0"
+   },
+   {
+    "page": 10,
+    "body": "1 PROFESSIONAL ELECTIVE COURSES: VERTICALS Registration of Professional Elective Courses from Verticals: Refer to the Regulations 2021, Clause 6.3. (Amended on 27.07.2023) Vertical for AIDS I Vertical II Full Stack Development for IT Vertical III Cloud Computing and Data Center Technologies Vertical IV Cyber Security and Data Privacy Vertical V Creative Media Vertical VI Emerging Technologies Vertical for AIDS II Knowledge Engineering Cloud Computing Cloud Computing Ethical Hacking Augmented Reality/Virtual Reality Augmented Reality/Virtual Reality Bio-Inspired Optimization Techniques Recommender Systems App Development Virtualization Digital and Mobile Forensics Multimedia and Animation Robotic Process Automation App Development Soft Computing Cloud Services Management Cloud Services Management Social Network Security Video Creation and Editing Neural Networks and Deep Learning Health Care Analytics Text and Speech Analysis UI and UX Design Data Warehousing Modern Cryptography UI and UX Design Cyber Security Cyber Security Business Analytics Software Testing and Automation Storage Technologies Engineering Secure Software Systems Digital marketing Quantum Computing Optimization Techniques Image and video analytics Web Application Security Software Defined Networks Cryptocurrency and Blockchain Technologies Multimedia Data Compression and Storage Cryptocurrency and Blockchain Technologies Game Theory Computer Vision DevOps Stream Processing Network Security Game Development Game Development Cognitive Science Principles of Programming Languages Security and Privacy"
+   },
+   {
+    "page": 138,
+    "body": "129 CO PO 1 2 3 4 5 6 7 8 9 10 11 12 1 3 3 3 2 2 - - - 3 - - 3 2 3 2 2 2 3 - - - 2 - 2 2 3 3 3 3 3 - - - - - - - 3 4 3 3 3 3 - - - - - - - 3 5 3 2 2 2 - 2 - - - - 2 2 AVg. 3 2.6 2.6 1.2 2.5 1 - - 2.5 - 2 2.6 1 - low, 2 - medium, 3 - high, ‘-' - no correlation CCS367 STORAGE TECHNOLOGIES L T P C 3 0 0 3 COURSE OBJECTIVES:  Characterize the functionalities of logical and physical components of storage  Describe various storage networking technologies  Identify different storage virtualization technologies  Discuss the different backup and recovery strategies  Understand common storage management activities and solutions UNIT I STORAGE SYSTEMS 9 Introduction to Information Storage: Digital data and its types, Information storage, Key characteristics of data center and Evolution of computing platforms. Information Lifecycle Management. Third Platform Technologies: Cloud computing and its essential characteristics, Cloud services and cloud"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.312,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 18,
+  "question": "How many credits are PCC and PEC respectively in the programme summary?",
+  "expected": "PCC 62 and PEC 18",
+  "page": 19,
+  "answer": "In the programme summary, PCC stands for \"Professional Course\" and PEC stands for \"Professional Elective\". The number of credits for PCC is 5 and for PEC is 6.",
+  "sources": [
+   {
+    "page": 19,
+    "body": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover,"
+   },
+   {
+    "page": 7,
+    "body": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC -"
+   },
+   {
+    "page": 7,
+    "body": "CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC - - - - 3 5. Professional Elective V PEC - - - - 3 6. Professional Elective VI PEC - - - - 3 7. Mandatory Course-II & AC 3 0 0 3 Non-credit course 8. NCC Credit Course Level 3# 3 0 0 3 TOTAL - - - - 19 *Open Elective – I Shall be chosen from the list of open electives offered by other Programmes & Mandatory Course-II is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-II) # NCC Credit Course level 3 is offered for NCC students only. The grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA SEMESTER VII / VIII*"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.569,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 19,
+  "question": "Which two Semester III labs carry 1.5 credits each?",
+  "expected": "AD3381 Database Design and Management Laboratory and AD3311 Artificial Intelligence Laboratory",
+  "page": 6,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 8,
+    "body": "8 S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. GE3791 Human Values and Ethics HSMC 2 0 0 2 2 2. Elective - Management# HSMC 3 0 0 3 3 3. Open Elective – II** OEC 3 0 0 3 3 4. Open Elective – III** OEC 3 0 0 3 3 5. Open Elective – IV** OEC 3 0 0 3 3 TOTAL 14 0 0 14 14 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. ** Open Elective II - IV (Shall be chosen from the list of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT"
+   },
+   {
+    "page": 19,
+    "body": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover,"
+   },
+   {
+    "page": 6,
+    "body": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.311,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 20,
+  "question": "Which regulation clause governs registration of professional elective courses from verticals and when was it amended?",
+  "expected": "Clause 6.3, 27 July 2023",
+  "page": 10,
+  "answer": "The regulation clause that governs registration of professional elective courses from verticals and was amended on 27.07.2023 is found on page 10.",
+  "sources": [
+   {
+    "page": 10,
+    "body": "1 PROFESSIONAL ELECTIVE COURSES: VERTICALS Registration of Professional Elective Courses from Verticals: Refer to the Regulations 2021, Clause 6.3. (Amended on 27.07.2023) Vertical for AIDS I Vertical II Full Stack Development for IT Vertical III Cloud Computing and Data Center Technologies Vertical IV Cyber Security and Data Privacy Vertical V Creative Media Vertical VI Emerging Technologies Vertical for AIDS II Knowledge Engineering Cloud Computing Cloud Computing Ethical Hacking Augmented Reality/Virtual Reality Augmented Reality/Virtual Reality Bio-Inspired Optimization Techniques Recommender Systems App Development Virtualization Digital and Mobile Forensics Multimedia and Animation Robotic Process Automation App Development Soft Computing Cloud Services Management Cloud Services Management Social Network Security Video Creation and Editing Neural Networks and Deep Learning Health Care Analytics Text and Speech Analysis UI and UX Design Data Warehousing Modern Cryptography UI and UX Design Cyber Security Cyber Security Business Analytics Software Testing and Automation Storage Technologies Engineering Secure Software Systems Digital marketing Quantum Computing Optimization Techniques Image and video analytics Web Application Security Software Defined Networks Cryptocurrency and Blockchain Technologies Multimedia Data Compression and Storage Cryptocurrency and Blockchain Technologies Game Theory Computer Vision DevOps Stream Processing Network Security Game Development Game Development Cognitive Science Principles of Programming Languages Security and Privacy"
+   },
+   {
+    "page": 11,
+    "body": "2 PROFESSIONAL ELECTIVE COURSES: VERTICALS VERTICAL 1: VERTICALS FOR AIDS I S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS350 Knowledge Engineering PEC 2 0 2 4 3 2. CCS360 Recommender Systems PEC 2 0 2 4 3 3. CCS364 Soft Computing PEC 2 0 2 4 3 4. CCS369 Text and Speech Analysis PEC 2 0 2 4 3 5. CCW331 Business Analytics PEC 2 0 2 4 3 6. CCS349 Image and Video Analytics PEC 2 0 2 4 3 7. CCS338 Computer Vision PEC 2 0 2 4 3 VERTICAL 2: FULL STACK DEVELOPMENT FOR IT S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS335 Cloud Computing PEC 2 0 2 4 3 2. CCS332 App Development PEC 2 0 2 4 3 3. CCS336 Cloud Services Management PEC 2 0 2 4 3 4. CCS370 UI and UX Design PEC 2 0 2 4 3 5. CCS366 Software Testing and Automation PEC 2 0 2 4 3 6. CCS374 Web Application Security PEC 2 0 2 4 3 7. CCS342 DevOps PEC 2 0"
+   },
+   {
+    "page": 19,
+    "body": "courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021."
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.491,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 21,
+  "question": "What is the hostel rent in rupees for first-year students in 2026?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 23,
+    "body": "Every student would choose one skill related to the arts whether visual arts or performing arts. Examples are painting, sculpture, pottery, music, dance etc. The student would pursue it everyday for the duration of the program. These would allow for creative expression. It would develop a sense of aesthetics and also enhance creativity which would, hopefully, grow into engineering design later. (iii) Universal Human Values This is the anchoring activity of the Induction Programme. It gets the student to explore oneself and allows one to experience the joy of learning, stand up to peer pressure, make decisions with courage, be aware of relationships with colleagues and supporting stay in the hostel and department, be sensitive to others, etc. A module in Universal Human Values provides the base. Methodology of teaching this content is extremely important. It must not be through do's and don'ts, but get students to explore and think by engaging them in a dialogue. It is best taught through group discussions and real life activities rather than lecturing. Discussions would be conducted in small groups of about 20 students with a faculty"
+   },
+   {
+    "page": 114,
+    "body": "analytics - Logic and Data Driven Models –Data Mining and Predictive Analysis Modelling –Machine Learning for Predictive analytics. UNIT IV HR & SUPPLY CHAIN ANALYTICS 6 Human Resources – Planning and Recruitment – Training and Development - Supply chain network - Planning Demand, Inventory and Supply – Logistics – Analytics applications in HR & Supply Chain - Applying HR Analytics to make a prediction of the demand for hourly employees for a year. UNIT V MARKETING & SALES ANALYTICS 6 Marketing Strategy, Marketing Mix, Customer Behaviour –selling Process – Sales Planning – Analytics applications in Marketing and Sales - predictive analytics for customers' behaviour in marketing and sales. 30 PERIODS LIST OF EXPERIMENTS: Use MS-Excel and Power-BI to perform the following experiments using a Business data set, and make presentations. Students may be encouraged to bring their own real-time socially relevant data set. I Cycle – MS Excel 1. Explore the features of Ms-Excel. 2. (i) Get the input from user and perform numerical operations (MAX, MIN, AVG, SUM, SQRT, ROUND) ii) Perform data import/export operations for different file formats. 3. Perform statistical operations - Mean, Median, Mode and Standard deviation, Variance, Skewness, Kurtosis 4. Perform Z-test, T-test & ANOVA"
+   },
+   {
+    "page": 44,
+    "body": "Newton’s divided difference interpolations – Newton’s forward and backward difference interpolation – Approximation of derivates using interpolation polynomials – Numerical single and double integrations using Trapezoidal and Simpson’s 1/3 rules. UNIT V NUMERICAL SOLUTION OF ORDINARY DIFFERENTIAL EQUATIONS 9 +3 Single step methods: Taylor’s series method - Euler’s method - Modified Euler’s method - Fourth order Runge-Kutta method for solving first order differential equations - Multi step methods: Milne’s and Adams - Bash forth predictor corrector methods for solving first order differential equations. TOTAL: 60 PERIODS COURSE OUTCOMES: Upon successful completion of the course, students will be able to: CO1:Apply the concept of testing of hypothesis for small and large samples in real life problems. CO2:Apply the basic concepts of classifications of design of experiments in the field of agriculture. CO3:Appreciate the numerical techniques of interpolation in various intervals and apply the numerical techniques of differentiation and integration for engineering problems. CO4:Understandthe knowledge of various techniques and methods for solving first and second order ordinary differential equations. CO5:Solve the partial and ordinary differential equations with initial and boundary conditions by using certain techniques with engineering applications. TEXT BOOKS: 1. Grewal, B.S., and Grewal, J.S., \"Numerical Methods in Engineering and Science\","
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.284,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 22,
+  "question": "What is the Wi-Fi password for the Artificial Intelligence Laboratory?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 4,
+    "body": "4 Data Exploration and Visualization 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Database Design and Management Laboratory 2 2 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence Laboratory 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Professional Development$ IV Probability and Statistics 3 3 1 1 0 0 0 0 2 0 0 2 Operating Systems 2 2 2 2 1 - - - 2 2 2 2 2 1 2 Machine Learning 2 2 3 2 2 - - - 2 2 2 2 2 2 1 Fundamentals of Data Science and Analytics 1 1 2 2 2 - - - 3 2 2 2 3 2 1 Computer Networks 2 2 2 2 2 - - - 2 2 2 1 2 2 2 Environmental Sciences and Sustainability 2.8 1.8 1 1 - 2.2 2.4 - - - - 1.8 - - - Data Science and Analytics Laboratory 2 2 1 2 2 - - - 2 2 2"
+   },
+   {
+    "page": 6,
+    "body": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0"
+   },
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.314,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 23,
+  "question": "Who is the assigned instructor for MA3151 in January 2027?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 5,
+    "body": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC 0 0 2 2 1 TOTAL 16 1 10 27 22 $ Skill Based Course SEMESTER II S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. HS3252 Professional"
+   },
+   {
+    "page": 27,
+    "body": "18 MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. UNIT I MATRICES 9 + 3 Eigenvalues and Eigenvectors of a real matrix – Characteristic equation – Properties of Eigenvalues and Eigenvectors – Cayley - Hamilton theorem – Diagonalization of matrices by orthogonal transformation – Reduction of a quadratic form to canonical form by orthogonal transformation – Nature of quadratic forms – Applications : Stretching of an elastic membrane. UNIT II DIFFERENTIAL CALCULUS 9 + 3 Representation of functions - Limit of a function - Continuity - Derivatives - Differentiation rules (sum, product, quotient, chain rules) - Implicit differentiation - Logarithmic differentiation - Applications : Maxima and Minima of functions of one variable. UNIT III FUNCTIONS OF SEVERAL VARIABLES 9 + 3 Partial differentiation – Homogeneous"
+   },
+   {
+    "page": 186,
+    "body": "1. y. Eleanor Bird, Jasmin Fox-Skelly, Nicola Jenner, Ruth Larbey, Emma Weitkamp and Alan Winfield ,”The ethics of artificial intelligence: Issues and initiatives”, EPRS | European Parliamentary Research Service Scientific Foresight Unit (STOA) PE 634.452 – March 2020 2. Patrick Lin, Keith Abney, George A Bekey,” Robot Ethics: The Ethical and Social Implications of Robotics”, The MIT Press- January 2014."
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.255,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 24,
+  "question": "What stipend in rupees is guaranteed for the AD3512 summer internship?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 7,
+    "body": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective – I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC -"
+   },
+   {
+    "page": 104,
+    "body": "95 AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 COURSE OUTCOMES: On completion of the course, the student will know about CO1: Industry Practices, Processes,Techniques, technology, automation and other core aspects of software industry CO2: Analyze, Design solutions to complex business problems CO3: Build and deploy solutions for target platform CO4: Preparation of Technical reports and presentation AD3811"
+   },
+   {
+    "page": 4,
+    "body": "2.6 2 2.2 2.8 2.6 Deep Learning Laboratory 2.6 2.6 1.6 2 1.4 - - - 2 2.4 2.2 1.6 2.4 2.8 2 Summer internship VI Embedded Systems and IoT 2.6 2 3 2.4 1.5 - - - 1 2.2 2.2 2.4 2.2 1.6 2.6 IV VII Human Values and Ethics Summer internship VIII Project Work / Internship 1 - low, 2 - medium, 3 - high, ‘-' - no correlation"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.259,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ },
+ {
+  "id": 25,
+  "question": "What is the placement percentage of the 2026 graduating batch?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "sources": [
+   {
+    "page": 166,
+    "body": "157 CCS353 MULTIMEDIA DATA COMPRESSION AND STORAGE L T P C 2 0 2 3 COURSE OBJECTIVES:  To understand the basics of compression techniques  To understand the categories of compression for text, image and video  To explore the modalities of text, image and video compression algorithms  To know about basics of consistency of data availability in storage devices  To understand the concepts of data streaming services UNIT I BASICS OF DATA COMPRESSION 6 Introduction ––Lossless and LossyCompression– Basics of Huffmann coding- Arithmetic coding- Dictionary techniques- Context based compression - Applications UNIT II IMAGE COMPRESSION 6 Lossless Image compression – JPEG-CALIC-JPEG LS-Prediction using conditional averages – Progressive Image Transmission – Lossless Image compression formats – Applications - Facsimile encoding UNIT III VIDEO COMPRESSION 6 Introduction – Motion Compensation – Video Signal Representation – H.261 – MPEG-1- MPEG-2- H.263. UNIT IV DATA PLACEMENT ON DISKS 6 Statistical placement on Disks – Striping on Disks – Replication Placement on Disks – Constraint allocation on Disks – Tertiary storage Devices – Continuous Placement on Hierarchical storage system – Statistical placement on Hierarchical storage systems – Constraint allocation on Hierarchical storage system UNIT V DISK SCHEDULING METHODS 6 Scheduling methods"
+   },
+   {
+    "page": 166,
+    "body": "PLACEMENT ON DISKS 6 Statistical placement on Disks – Striping on Disks – Replication Placement on Disks – Constraint allocation on Disks – Tertiary storage Devices – Continuous Placement on Hierarchical storage system – Statistical placement on Hierarchical storage systems – Constraint allocation on Hierarchical storage system UNIT V DISK SCHEDULING METHODS 6 Scheduling methods for disk requests – Feasibility conditions of concurrent streams– Scheduling methods for request streams 30 PERIODS LIST OF EXPERIMENTS 1. Construct Huffman codes for given symbol probabilities. 2. Encode run lengths with fixed-length code. 3. Lempel-Ziv algorithm for adaptive variable-length encoding 4. Compress the given word using arithmetic coding based on the frequency of the letters. 5. Write a shell script, which converts all images in the current directory in JPEG. 6. Write a program to split images from a video without using any primitives. 7. Create a photo album of a trip by applying appropriate image dimensions and format. 8. Write the code for identifying the popularity of content retrieval from media server. 9. Write the code for ensuring data availability in disks using strip based method. 10. Program for scheduling requests for data streams. 30 PERIODS TOTAL : 60 PERIODS COURSE OUTCOMES: CO1:"
+   },
+   {
+    "page": 23,
+    "body": "14 IP3151 INDUCTION PROGRAMME This is a mandatory 2 week programme to be conducted as soon as the students enter the institution. Normal classes start only after the induction program is over. The induction programme has been introduced by AICTE with the following objective: “Engineering colleges were established to train graduates well in the branch/department of admission, have a holistic outlook, and have a desire to work for national needs and beyond. The graduating student must have knowledge and skills in the area of his/her study. However, he/she must also have a broad understanding of society and relationships. Character needs to be nurtured as an essential quality by which he/she would understand and fulfill his/her responsibility as an engineer, a citizen and a human being. Besides the above, several meta-skills and underlying values are needed.” “One will have to work closely with the newly joined students in making them feel comfortable, allow them to explore their academic interests and activities, reduce competition and make them work for excellence, promote bonding within them, build relations between teachers and students, give a broader view of life, and build character. “ Hence, the purpose of this programme is to make the students feel"
+   },
+   {
+    "page": 1,
+    "body": "1 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM I"
+   }
+  ],
+  "seconds": 0.256,
+  "peakMiB": 1533,
+  "backend": "vulkan"
+ }
+]

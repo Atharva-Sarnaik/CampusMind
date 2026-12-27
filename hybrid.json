@@ -1,0 +1,443 @@
+[
+ {
+  "id": 1,
+  "question": "Which university issued this curriculum?",
+  "expected": "Anna University, Chennai",
+  "page": 1,
+  "answer": "ANNA UNIVERSITY, CHENNAI",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 1,
+    "body": "Curriculum institution: ANNA UNIVERSITY, CHENNAI. NON- AUTONOMOUS AFFILIATED COLLEGES. REGULATIONS 2021. CHOICE BASED CREDIT SYSTEM"
+   }
+  ],
+  "seconds": 0.011,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 2,
+  "question": "Which regulations year applies to the non-autonomous affiliated colleges?",
+  "expected": "2021",
+  "page": 1,
+  "answer": "Regulations 2021 apply to the non-autonomous affiliated colleges.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 1,
+    "body": "Curriculum institution: ANNA UNIVERSITY, CHENNAI. NON- AUTONOMOUS AFFILIATED COLLEGES. REGULATIONS 2021. CHOICE BASED CREDIT SYSTEM"
+   }
+  ],
+  "seconds": 0.225,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 3,
+  "question": "How many total credits are required for the B.Tech programme?",
+  "expected": "163",
+  "page": 8,
+  "answer": "The B.Tech programme requires a total of 163 credits.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 19,
+    "body": "Programme total credits: 163"
+   }
+  ],
+  "seconds": 0.206,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 4,
+  "question": "What is the course code for Matrices and Calculus?",
+  "expected": "MA3151",
+  "page": 5,
+  "answer": "MA3151 · Matrices and Calculus",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 5,
+    "body": "SEMESTER I | Course title: Matrices and Calculus. Course code: MA3151. Category: BSC. Lectures 3, tutorials 1, practical periods 0, contact periods 4, credits 4."
+   }
+  ],
+  "seconds": 0.004,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 5,
+  "question": "What is the course title of AD3301?",
+  "expected": "Data Exploration and Visualization",
+  "page": 6,
+  "answer": "The course title of AD3301 is Data Exploration and Visualization.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 6,
+    "body": "SEMESTER III | Course title: Data Exploration and Visualization. Course code: AD3301. Category: PCC. Lectures 3, tutorials 0, practical periods 2, contact periods 5, credits 4."
+   }
+  ],
+  "seconds": 0.197,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 6,
+  "question": "How many weeks does the AD3512 summer internship last?",
+  "expected": "4 weeks",
+  "page": 104,
+  "answer": "The AD3512 summer internship lasts for 04 weeks.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 104,
+    "body": "AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 "
+   }
+  ],
+  "seconds": 0.214,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 7,
+  "question": "What is the code for the Artificial Intelligence Laboratory?",
+  "expected": "AD3311",
+  "page": 6,
+  "answer": "AD3311 · Artificial Intelligence Laboratory",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 6,
+    "body": "SEMESTER III | Course title: Artificial Intelligence Laboratory. Course code: AD3311. Category: PCC. Lectures 0, tutorials 0, practical periods 3, contact periods 3, credits 1.5."
+   }
+  ],
+  "seconds": 0.007,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 8,
+  "question": "Which topic is Unit I of MA3151 Matrices and Calculus?",
+  "expected": "Matrices",
+  "page": 27,
+  "answer": "Unit I of MA3151 Matrices and Calculus covers MATRICES.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 27,
+    "body": "18 MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. UNIT I MATRICES 9 + 3 Eigenvalues and Eigenvectors of a real matrix – Characteristic equation – Properties of Eigenvalues and Eigenvectors – Cayley - Hamilton theorem – Diagonalization of matrices by orthogonal transformation – Reduction of a quadratic form to canonical form by orthogonal transformation – Nature of quadratic forms – Applications : Stretching of an elastic membrane. UNIT II DIFFERENTIAL CALCULUS 9 + 3 Representation of functions - Limit of a function - Continuity - Derivatives - Differentiation rules (sum, product, quotient, chain rules) - Implicit differentiation - Logarithmic differentiation - Applications : Maxima and Minima of functions of one variable. UNIT III FUNCTIONS OF SEVERAL VARIABLES 9 + 3 Partial differentiation – Homogeneous"
+   }
+  ],
+  "seconds": 0.287,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 9,
+  "question": "What is the code for Cloud Services Management in Vertical 3?",
+  "expected": "CCS336",
+  "page": 12,
+  "answer": "CCS336 · Cloud Services Management",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 12,
+    "body": "VERTICAL 3: CLOUD COMPUTING AND DATA CENTER TECHNOLOGIES | Course title: Cloud Services Management. Course code: CCS336. Category: PEC. Lectures 2, tutorials 0, practical periods 2, contact periods 4, credits 3."
+   }
+  ],
+  "seconds": 0.024,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 10,
+  "question": "What is the title of professional elective Vertical 4 containing Ethical Hacking?",
+  "expected": "Cyber Security and Data Privacy",
+  "page": 12,
+  "answer": "The title of the professional elective Vertical 4 containing Ethical Hacking is \"Cyber Security and Data Privacy\".",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 12,
+    "body": "VERTICAL 4: CYBER SECURITY AND DATA PRIVACY | Course title: Ethical Hacking. Course code: CCS344. Category: PEC. Lectures 2, tutorials 0, practical periods 2, contact periods 4, credits 3."
+   }
+  ],
+  "seconds": 0.268,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 11,
+  "question": "For AD3512, what must be submitted after training and when is it due?",
+  "expected": "Detailed report within ten days of the start of the next semester",
+  "page": 104,
+  "answer": "After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester.",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 104,
+    "body": "AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 "
+   }
+  ],
+  "seconds": 0.005,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 12,
+  "question": "How do Honours and Minor differ in the verticals students may choose?",
+  "expected": "Honours allows one or more verticals of the same programme. Minor uses one vertical of another programme or an approved minor vertical.",
+  "page": 19,
+  "answer": "Honours and Minor degrees differ in that Honours students are restricted to courses from the same vertical or a combination of different verticals of the same programme of study. Minor degree students, on the other hand, can register for additional courses (18 credits) from semester V onwards, but these courses must be in a particular vertical from any one of the other programmes, and they can also register for courses from any one of the following verticals also.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 19,
+    "body": "ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021."
+   }
+  ],
+  "seconds": 0.836,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 13,
+  "question": "When can students start additional courses for Honours and how many extra credits are needed?",
+  "expected": "Semester V onwards, 18 extra credits",
+  "page": 19,
+  "answer": "Students can start additional courses for Honours from semester V onwards, and they need to register for 18 credits.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 19,
+    "body": "ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only. For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021."
+   }
+  ],
+  "seconds": 0.292,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 14,
+  "question": "If I undergo internship in Semester VII, when will the Semester VII courses be offered?",
+  "expected": "Semester VIII",
+  "page": 8,
+  "answer": "If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 8,
+    "body": "8 S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. GE3791 Human Values and Ethics HSMC 2 0 0 2 2 2. Elective - Management# HSMC 3 0 0 3 3 3. Open Elective – II** OEC 3 0 0 3 3 4. Open Elective – III** OEC 3 0 0 3 3 5. Open Elective – IV** OEC 3 0 0 3 3 TOTAL 14 0 0 14 14 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. ** Open Elective II - IV (Shall be chosen from the list of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT"
+   }
+  ],
+  "seconds": 0.3,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 15,
+  "question": "Compare the credits of AD3512 Summer Internship and AD3811 Project Work / Internship.",
+  "expected": "AD3512 has 2, AD3811 has 10",
+  "page": 104,
+  "answer": "AD3512 · Summer internship — 2 credits\nAD3811 · Project Work / Internship — 10 credits",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 7,
+    "body": " | Course title: Summer internship. Course code: AD3512. Category: EEC. Lectures 0, tutorials 0, practical periods 0, contact periods 0, credits 2."
+   },
+   {
+    "page": 8,
+    "body": "SEMESTER VIII /VII | Course title: Project Work / Internship. Course code: AD3811. Category: EEC. Lectures 0, tutorials 0, practical periods 20, contact periods 20, credits 10."
+   }
+  ],
+  "seconds": 0.009,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 16,
+  "question": "Which two laboratory courses in Semester IV each have four practical periods per week?",
+  "expected": "AD3411 Data Science and Analytics Laboratory and AD3461 Machine Learning Laboratory",
+  "page": 6,
+  "answer": "The two laboratory courses in Semester IV each with four practical periods per week are Data Science and Analytics Laboratory (Course code: AD3411) and Machine Learning Laboratory (Course code: AD3461).",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 6,
+    "body": "SEMESTER IV | Course title: Data Science and Analytics Laboratory. Course code: AD3411. Category: PCC. Lectures 0, tutorials 0, practical periods 4, contact periods 4, credits 2."
+   },
+   {
+    "page": 6,
+    "body": "SEMESTER IV | Course title: Machine Learning Laboratory. Course code: AD3461. Category: PCC. Lectures 0, tutorials 0, practical periods 4, contact periods 4, credits 2."
+   }
+  ],
+  "seconds": 0.443,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 17,
+  "question": "In Vertical 3 Cloud Computing and Data Center Technologies, which course has zero practical periods and what is its code?",
+  "expected": "Storage Technologies, CCS367",
+  "page": 12,
+  "answer": "CCS367 · Storage Technologies",
+  "mode": "PDF lookup",
+  "sources": [
+   {
+    "page": 12,
+    "body": "VERTICAL 3: CLOUD COMPUTING AND DATA CENTER TECHNOLOGIES | Course title: Storage Technologies. Course code: CCS367. Category: PEC. Lectures 3, tutorials 0, practical periods 0, contact periods 3, credits 3."
+   }
+  ],
+  "seconds": 0.038,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 18,
+  "question": "How many credits are PCC and PEC respectively in the programme summary?",
+  "expected": "PCC 62 and PEC 18",
+  "page": 19,
+  "answer": "PCC total credits: 62\nPEC total credits: 18",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 19,
+    "body": "PCC total credits: 62"
+   },
+   {
+    "page": 19,
+    "body": "PEC total credits: 18"
+   }
+  ],
+  "seconds": 0.187,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 19,
+  "question": "Which two Semester III labs carry 1.5 credits each?",
+  "expected": "AD3381 Database Design and Management Laboratory and AD3311 Artificial Intelligence Laboratory",
+  "page": 6,
+  "answer": "The two Semester III labs that carry 1.5 credits each are Database Design and Management Laboratory (Course code: AD3381) and Artificial Intelligence Laboratory (Course code: AD3311).",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 6,
+    "body": "SEMESTER III | Course title: Database Design and Management Laboratory. Course code: AD3381. Category: PCC. Lectures 0, tutorials 0, practical periods 3, contact periods 3, credits 1.5."
+   },
+   {
+    "page": 6,
+    "body": "SEMESTER III | Course title: Artificial Intelligence Laboratory. Course code: AD3311. Category: PCC. Lectures 0, tutorials 0, practical periods 3, contact periods 3, credits 1.5."
+   }
+  ],
+  "seconds": 0.432,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 20,
+  "question": "Which regulation clause governs registration of professional elective courses from verticals and when was it amended?",
+  "expected": "Clause 6.3, 27 July 2023",
+  "page": 10,
+  "answer": "The regulation clause that governs registration of professional elective courses from verticals is found on page 10, specifically in Clause 6.3 of the 2021 Regulations, which was amended on 27.07.2023.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 10,
+    "body": "1 PROFESSIONAL ELECTIVE COURSES: VERTICALS Registration of Professional Elective Courses from Verticals: Refer to the Regulations 2021, Clause 6.3. (Amended on 27.07.2023) Vertical for AIDS I Vertical II Full Stack Development for IT Vertical III Cloud Computing and Data Center Technologies Vertical IV Cyber Security and Data Privacy Vertical V Creative Media Vertical VI Emerging Technologies Vertical for AIDS II Knowledge Engineering Cloud Computing Cloud Computing Ethical Hacking Augmented Reality/Virtual Reality Augmented Reality/Virtual Reality Bio-Inspired Optimization Techniques Recommender Systems App Development Virtualization Digital and Mobile Forensics Multimedia and Animation Robotic Process Automation App Development Soft Computing Cloud Services Management Cloud Services Management Social Network Security Video Creation and Editing Neural Networks and Deep Learning Health Care Analytics Text and Speech Analysis UI and UX Design Data Warehousing Modern Cryptography UI and UX Design Cyber Security Cyber Security Business Analytics Software Testing and Automation Storage Technologies Engineering Secure Software Systems Digital marketing Quantum Computing Optimization Techniques Image and video analytics Web Application Security Software Defined Networks Cryptocurrency and Blockchain Technologies Multimedia Data Compression and Storage Cryptocurrency and Blockchain Technologies Game Theory Computer Vision DevOps Stream Processing Network Security Game Development Game Development Cognitive Science Principles of Programming Languages Security and Privacy"
+   }
+  ],
+  "seconds": 0.535,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 21,
+  "question": "What is the hostel rent in rupees for first-year students in 2026?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 23,
+    "body": "Every student would choose one skill related to the arts whether visual arts or performing arts. Examples are painting, sculpture, pottery, music, dance etc. The student would pursue it everyday for the duration of the program. These would allow for creative expression. It would develop a sense of aesthetics and also enhance creativity which would, hopefully, grow into engineering design later. (iii) Universal Human Values This is the anchoring activity of the Induction Programme. It gets the student to explore oneself and allows one to experience the joy of learning, stand up to peer pressure, make decisions with courage, be aware of relationships with colleagues and supporting stay in the hostel and department, be sensitive to others, etc. A module in Universal Human Values provides the base. Methodology of teaching this content is extremely important. It must not be through do's and don'ts, but get students to explore and think by engaging them in a dialogue. It is best taught through group discussions and real life activities rather than lecturing. Discussions would be conducted in small groups of about 20 students with a faculty"
+   }
+  ],
+  "seconds": 0.154,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 22,
+  "question": "What is the Wi-Fi password for the Artificial Intelligence Laboratory?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 4,
+    "body": "4 Data Exploration and Visualization 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Database Design and Management Laboratory 2 2 2 2 1 - - - 2 2 2 2 2 2 2 Artificial Intelligence Laboratory 2 1 2 2 1 - - - 2 2 2 2 2 2 2 Professional Development$ IV Probability and Statistics 3 3 1 1 0 0 0 0 2 0 0 2 Operating Systems 2 2 2 2 1 - - - 2 2 2 2 2 1 2 Machine Learning 2 2 3 2 2 - - - 2 2 2 2 2 2 1 Fundamentals of Data Science and Analytics 1 1 2 2 2 - - - 3 2 2 2 3 2 1 Computer Networks 2 2 2 2 2 - - - 2 2 2 1 2 2 2 Environmental Sciences and Sustainability 2.8 1.8 1 1 - 2.2 2.4 - - - - 1.8 - - - Data Science and Analytics Laboratory 2 2 1 2 2 - - - 2 2 2"
+   }
+  ],
+  "seconds": 0.173,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 23,
+  "question": "Who is the assigned instructor for MA3151 in January 2027?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 27,
+    "body": "MA3151 MATRICES AND CALCULUS L T P C 3 1 0 4 COURSE OBJECTIVES:  To develop the use of matrix algebra techniques that are needed by engineers for practical applications.  To familiarize the students with differential calculus.  To familiarize the student with functions of several variables. This is needed in many branches of engineering.  To make the students understand various techniques of integration.  To acquaint the student with mathematical tools needed in evaluating multiple integrals and their applications. "
+   }
+  ],
+  "seconds": 0.152,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 24,
+  "question": "What stipend in rupees is guaranteed for the AD3512 summer internship?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 104,
+    "body": "AD3512 SUMMER INTERNSHIP L T P C 0 0 0 2 COURSE OBJECTIVES: To enable the students to  Get connected with reputed industry/ laboratory/academia / research institute  Get practical knowledge on Product Development / Services and operations / Software Design and Development / Testing / Analytics/ research/ startups/ professionalism / business processes and insights / domain knowledge/ Industry Practices/ and other related aspects and develop skills to solve related problems  Develop technical, soft, team skills to cater to the needs of the industry / academia / businesses / research / organizations in the core aspects of Automation, Digitalization The students individually undergo training in reputed firms/ research institutes / laboratories for the specified duration. After the completion of training, a detailed report should be submitted within ten days from the commencement of next semester. The students will be evaluated as per the Regulations. No. of Weeks: 04 "
+   }
+  ],
+  "seconds": 0.153,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ },
+ {
+  "id": 25,
+  "question": "What is the placement percentage of the 2026 graduating batch?",
+  "expected": "Not found in the syllabus",
+  "page": null,
+  "answer": "Not found in the syllabus.",
+  "mode": "Qwen 1.5B",
+  "sources": [
+   {
+    "page": 166,
+    "body": "157 CCS353 MULTIMEDIA DATA COMPRESSION AND STORAGE L T P C 2 0 2 3 COURSE OBJECTIVES:  To understand the basics of compression techniques  To understand the categories of compression for text, image and video  To explore the modalities of text, image and video compression algorithms  To know about basics of consistency of data availability in storage devices  To understand the concepts of data streaming services UNIT I BASICS OF DATA COMPRESSION 6 Introduction ––Lossless and LossyCompression– Basics of Huffmann coding- Arithmetic coding- Dictionary techniques- Context based compression - Applications UNIT II IMAGE COMPRESSION 6 Lossless Image compression – JPEG-CALIC-JPEG LS-Prediction using conditional averages – Progressive Image Transmission – Lossless Image compression formats – Applications - Facsimile encoding UNIT III VIDEO COMPRESSION 6 Introduction – Motion Compensation – Video Signal Representation – H.261 – MPEG-1- MPEG-2- H.263. UNIT IV DATA PLACEMENT ON DISKS 6 Statistical placement on Disks – Striping on Disks – Replication Placement on Disks – Constraint allocation on Disks – Tertiary storage Devices – Continuous Placement on Hierarchical storage system – Statistical placement on Hierarchical storage systems – Constraint allocation on Hierarchical storage system UNIT V DISK SCHEDULING METHODS 6 Scheduling methods"
+   }
+  ],
+  "seconds": 0.183,
+  "peakMiB": 2137,
+  "backend": "vulkan"
+ }
+]
